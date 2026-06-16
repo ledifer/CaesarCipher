@@ -33,7 +33,6 @@
 - `FormBorderStyle`: `FixedSingle`
 - `MaximizeBox`: `false`
 - `StartPosition`: `CenterScreen`
-- `Потом поменять`
 
 ## Структура проекта
 
